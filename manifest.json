@@ -8180,7 +8180,7 @@
         "Have a trusted teammate or a professional service run the same recon on you — you have blind spots about your own history that a fresh set of eyes will not",
         "Document everything found in a private note — this becomes your removal worklist and your baseline for future checks",
         "Rank findings by wrench-attack relevance: home address + wealth signal + routine information is the critical triad; everything else is secondary",
-        "Use a data-removal service (DeleteMe, Kanary, Optery, or similar) to continuously purge data-broker listings — or work through manual opt-out lists (e.g. Yael Grauer's Big Ass Data Broker Opt-Out List) if you prefer not to hand a service your data",
+        "Use a data-removal service (DeleteMe, Kanary, Optery, or similar) to continuously purge data-broker listings; use a local open-source tool such as f*ck data brokers to generate and track requests while keeping the workflow local; or work through manual opt-out lists (e.g. Yael Grauer's Big Ass Data Broker Opt-Out List)",
         "Prioritize the brokers that showed your current home address and relatives in your self-OSINT — those listings are the wrench-attack shopping catalog",
         "Remove your home address from public registries wherever possible:",
         "Domain WHOIS — enable registrar privacy on every domain you own, and check historical WHOIS (attackers use archives) to know what already leaked",

@@ -43,7 +43,7 @@ Run recon on yourself before an attacker does. Do this from a clean browser prof
 
 ## Reduce It
 
-- [ ] Use a data-removal service (DeleteMe, Kanary, Optery, or similar) to continuously purge data-broker listings — or work through manual opt-out lists (e.g. Yael Grauer's Big Ass Data Broker Opt-Out List) if you prefer not to hand a service your data
+- [ ] Use a data-removal service (DeleteMe, Kanary, Optery, or similar) to continuously purge data-broker listings; use a local open-source tool such as [f*ck data brokers](https://databrokers.dev/) to generate and track requests while keeping the workflow local; or work through manual opt-out lists (e.g. Yael Grauer's Big Ass Data Broker Opt-Out List)
 	- [ ] Prioritize the brokers that showed your current home address and relatives in your self-OSINT — those listings are the wrench-attack shopping catalog
 - [ ] Remove your home address from public registries wherever possible:
 	- [ ] Domain WHOIS — enable registrar privacy on every domain you own, and check historical WHOIS (attackers use archives) to know what already leaked

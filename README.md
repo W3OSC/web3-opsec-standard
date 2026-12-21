@@ -124,3 +124,5 @@ Your support helps fund continued development, new security guides, and communit
     </td>
   </tr>
 </table>
+
+Additional contributing project: [f*ck data brokers](https://databrokers.dev/) (maintained by Garrett Stimpson).
